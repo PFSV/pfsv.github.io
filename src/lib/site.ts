@@ -5,10 +5,8 @@ export const profile = {
   location: 'Seoul, Korea',
   email: 'xianxie31@korea.ac.kr',
   github: 'https://github.com/PFSV',
-  portfolio: 'https://github.com/PFSV/portfolio',
   huggingFace: 'https://huggingface.co/hyunseop',
   orcid: 'https://orcid.org/0009-0000-0905-4337',
-  cv: '/assets/cv/hyeonseop_yoon_cv.pdf',
   statement:
     'I build grounded, evidence-driven language systems that connect retrieval research with production constraints.',
 } as const;
@@ -18,7 +16,6 @@ export const nav = [
   { label: 'Research', href: '/research/' },
   { label: 'Work', href: '/work/' },
   { label: 'About', href: '/about/' },
-  { label: 'CV', href: profile.cv },
 ] as const;
 
 export type EvidenceLevel = 'Runnable code' | 'Public model + evaluation' | 'Case study';
@@ -138,22 +135,10 @@ export const publications = [
     href: 'https://arxiv.org/abs/2609.00844',
   },
   {
-    year: '2024',
-    title: 'Metaphor in Mind and Machine',
-    venue: 'OHBM 2024 / Aperture Neuro',
-    href: 'https://doi.org/10.52294/001c.120592',
-  },
-  {
     year: '2023',
     title: 'Comparative Analysis of Brain and NLP Models for Reasoning Tasks',
     venue: 'Brain Engineering Society of Korea',
-    href: 'https://github.com/PFSV/portfolio/blob/main/projects/brain-and-language-research.md',
-  },
-  {
-    year: '2022',
-    title: 'Korean Twitter Bot Detection based on Deep Learning',
-    venue: 'Korea Software Congress / KIISE',
-    href: 'https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11224455',
+    href: 'https://besk.kr/Upload/Board/2023%20%ED%95%9C%EA%B5%AD%EB%87%8C%EA%B3%B5%ED%95%99%ED%9A%8C%20%ED%95%98%EA%B3%84%20%EC%9B%8C%ED%81%AC%EC%83%B5%20%EC%B4%88%EB%A1%9D%EC%A7%91_%EC%B5%9C%EC%A2%85.pdf',
   },
 ] as const;
 
@@ -198,20 +183,8 @@ export const honors = [
   {
     year: '2023',
     title: 'Outstanding Poster Award',
-    issuer: 'Korean Society for Human Brain Mapping',
-    detail: 'Metaphor in Mind and Machine',
-  },
-  {
-    year: '2023',
-    title: 'Outstanding Poster Award',
     issuer: 'Brain Engineering Society of Korea',
     detail: 'Comparative Analysis of Brain and NLP Models for Reasoning Tasks',
-  },
-  {
-    year: '2022',
-    title: 'Outstanding Research Award',
-    issuer: 'Korea Software Congress, KIISE',
-    detail: 'Korean Twitter Bot Detection based on Deep Learning',
   },
 ] as const;
 

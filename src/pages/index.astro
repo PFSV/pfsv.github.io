@@ -17,7 +17,6 @@ const featured = projects.slice(0, 3);
         by an earlier research background in language, cognition, and neural representation.
       </p>
       <div class="actions">
-        <a class="button primary" href={profile.cv}>Full CV · PDF</a>
         <a class="button" href={profile.github}>GitHub</a>
         <a class="button" href={profile.huggingFace}>Hugging Face</a>
         <a class="button" href={profile.orcid}>ORCID</a>
@@ -27,9 +26,9 @@ const featured = projects.slice(0, 3);
     <aside class="hero-proof" aria-label="Portfolio at a glance">
       <p class="proof-label">At a glance</p>
       <dl>
-        <div><dt>4</dt><dd>publications</dd></div>
+        <div><dt>{publications.length}</dt><dd>publications</dd></div>
         <div><dt>2</dt><dd>public models</dd></div>
-        <div><dt>3</dt><dd>research awards</dd></div>
+        <div><dt>{honors.length}</dt><dd>{honors.length === 1 ? 'research award' : 'research awards'}</dd></div>
       </dl>
       <p>Grounding, faithful evaluation, reproducibility—and an abstention path when evidence is insufficient.</p>
     </aside>
